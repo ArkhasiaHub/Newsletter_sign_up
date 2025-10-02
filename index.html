@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link href="css/stylesheet.css" rel="stylesheet" type="text/css">
+  <link href="css/sign_up.css" rel="stylesheet" type="text/css">
+  <link href="css/success_message.css" rel="stylesheet" type="text/css">
+  
+  <script defer src="script/main.js"></script>
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+</head>
+<body>
+  <main>
+    <!-- Sign-up form start -->
+    <section class="sign-up" aria-hidden="false">
+      <picture>
+        <source media="(min-width:1024px)" srcset="assets/images/illustration-sign-up-desktop.svg">
+        <img src="assets/images/illustration-sign-up-mobile.svg" alt="illustration-sign-up-mobile">
+      </picture>
+      
+      <div class="sign-up-content">
+        <h1>Stay updated!</h1>
+        <p class="sign-up-description">
+          Join 60,000+ product managers receiving monthly updates on:
+        </p>
+        <ul>
+          <li>Product discovery and building what matters</li>
+          <li>Measuring to ensure updates are a success</li>
+          <li>And much more!</li>
+        </ul>
+        <p class="form-title">Email address</p>
+        <form action="" method="post" id="form">
+          <input 
+            type="email"
+            name="email"
+            placeholder="email@company.com"
+            required
+          >
+          <button type="submit">Subscribe to monthly newsletter</button>
+        </form>
+      </div>
+    </section>
+    <!-- Sign-up form end -->
+
+    <!-- Success message start -->
+    <section class="success-message hidden" aria-hidden="true">
+      <img src="assets/images/icon-success.svg" alt="icon-message-success">
+      <h1>Thanks for subscribing!</h1>
+      <p>
+        A confirmation email has been sent to <strong id="emailData">ash@loremcompany.com</strong>. 
+        Please open it and click the button inside to confirm your subscription.
+      </p>
+      <button id="dismiss-button">
+        Dismiss message
+      </button>
+    </section>
+    <!-- Success message end -->
+  </main>
+</body>
+</html>
